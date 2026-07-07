@@ -1,0 +1,9 @@
+# Ignore all files by default
+*
+
+# Allow only the standalone ZIP package, README, screenshots, and git configuration files
+!Tubedrop.zip
+!README.md
+!screenshots/
+!screenshots/*.png
+!.gitignore
